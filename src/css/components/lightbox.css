@@ -7,10 +7,10 @@ img[data-full-img] {
 }
 
 #lightbox {
-  padding: 0;
-  border: none;
-  background: transparent;
-  overflow: hidden;
+  padding: 3rem;
+  border: 3px solid #222;
+  border-radius: 12px;
+  background: white;
 }
 #lightbox[open] {
   animation: zoomIn 600ms;
@@ -27,12 +27,12 @@ img[data-full-img] {
 }
 
 dialog#lightbox::backdrop {
-  background-color: rgb(0 0 0 / 0.8);
+  background-color: rgb(180 150 120 / 0.4);
   animation: fadeIn 3s;
 }
 
 #lightbox img {
   display: block;
-  max-width: 90vw;
-  max-height: 90vh;
+  max-width: 80vw;
+  max-height: 75vh;
 }
