@@ -1,6 +1,6 @@
-- nom :
-- prénom :
-- URL Netlify :
+- nom : Mwanda binda 
+- prénom : Emmanuel
+- URL Netlify : 
 
 # Travail
 
